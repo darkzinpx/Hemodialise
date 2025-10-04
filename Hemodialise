@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hemodiálise - Explicação</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header, footer {
+      background: #004080;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+    }
+    h1, h2 {
+      color: #004080;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hemodiálise</h1>
+    <p>Explicação sobre o tratamento</p>
+  </header>  <main>
+    <h2>O que é a Hemodiálise?</h2>
+    <p>A hemodiálise é um tratamento que substitui a função dos rins quando eles não conseguem mais filtrar o sangue corretamente. Uma máquina remove o sangue do corpo, filtra as impurezas e devolve o sangue limpo ao paciente.</p><h2>Como funciona o processo?</h2>
+<p>O sangue passa por um filtro chamado dialisador, que funciona como um rim artificial. O procedimento dura geralmente de 3 a 4 horas e precisa ser realizado várias vezes por semana.</p>
+
+<h2>Profissionais envolvidos</h2>
+<p>Médicos, enfermeiros e técnicos em enfermagem acompanham o paciente durante todo o processo para garantir segurança e eficácia do tratamento.</p>
+
+<h2>Importância</h2>
+<p>A hemodiálise não é uma cura, mas garante que os pacientes com insuficiência renal possam viver com mais qualidade de vida e realizar suas atividades do dia a dia.</p>
+
+  </main>  <footer>
+    <p>Trabalho escolar - Hemodiálise | 2025</p>
+    <p><strong>Integrantes do grupo:</strong> Leonan, Kauê, Gabriel e João Vitor</p>
+  </footer>
+</body>
+</html>
